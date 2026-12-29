@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    font-family: "Courier new", monospace;
+    font-family: "Courier New", monospace;
     display: flex;
     min-height: 100vh;
     flex-direction: column;
@@ -42,6 +42,10 @@ body {
 #title {
     font-size: 2em;
     text-wrap: balance;
+}
+
+#title #bloom {
+    margin-left: 0.15em;
 }
 
 #links {
