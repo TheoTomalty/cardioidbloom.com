@@ -1,6 +1,11 @@
+@font-face {
+    font-family: "Cutive Mono";
+    src: url("/fonts/CutiveMono-Regular.ttf") format("truetype");
+}
+
 body {
     margin: 0;
-    font-family: "Courier New", monospace;
+    font-family: "Cutive Mono", monospace;
     display: flex;
     min-height: 100vh;
     flex-direction: column;
